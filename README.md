@@ -1,3 +1,5 @@
+**Retired:** no longer maintained.
+
 <h1 align="center">Overlay Scrollbars</h1>
 <p align="center">
   <a href="https://github.com/StylishThemes/Overlay-Scrollbars/tags">
